@@ -108,7 +108,6 @@ Hands-on projects exploring automated software testing, browser automation and b
 
 ---
 
-## 🐍 My GitHub Contributions
 
 
 <h2 align="center">🐍 My GitHub Contributions</h2>
